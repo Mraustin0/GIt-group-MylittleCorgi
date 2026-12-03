@@ -7,10 +7,7 @@ public class FizzBuzzPartA {
     private static final int LAST = 50;
 
     public static String convert(int n) {
-        if (n % 15 == 0) return "FizzBuzz";
-        if (n % 3 == 0) return "Fizz";
-        if (n % 5 == 0) return "Buzz";
-        return String.valueOf(n);
+        return FizzBuzz.convert(n);
     }
 
     public static List<String> generate() {
