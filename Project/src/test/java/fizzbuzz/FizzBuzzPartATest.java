@@ -1,5 +1,6 @@
 package fizzbuzz;
 
+import java.util.List;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
@@ -26,5 +27,15 @@ class FizzBuzzPartATest {
     void multiplesOf3And5ReturnFizzBuzz() {
         assertEquals("FizzBuzz", FizzBuzzPartA.convert(15));
         assertEquals("FizzBuzz", FizzBuzzPartA.convert(30));
+    }
+
+    @Test
+    void generateReturns50ItemsFrom1To50() {
+        List<String> result = FizzBuzzPartA.generate();
+        assertEquals(50, result.size());
+        assertEquals("1", result.get(0));
+        assertEquals("Fizz", result.get(2));
+        assertEquals("FizzBuzz", result.get(14));
+        assertEquals("Buzz", result.get(49));
     }
 }
