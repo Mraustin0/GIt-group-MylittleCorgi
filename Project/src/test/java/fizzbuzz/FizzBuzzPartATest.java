@@ -15,4 +15,10 @@ class FizzBuzzPartATest {
         assertEquals("Fizz", FizzBuzzPartA.convert(3));
         assertEquals("Fizz", FizzBuzzPartA.convert(6));
     }
+
+    @Test
+    void multiplesOf5ReturnBuzz() {
+        assertEquals("Buzz", FizzBuzzPartA.convert(5));
+        assertEquals("Buzz", FizzBuzzPartA.convert(10));
+    }
 }
