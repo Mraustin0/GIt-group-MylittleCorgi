@@ -9,4 +9,10 @@ class FizzBuzzPartATest {
         assertEquals("1", FizzBuzzPartA.convert(1));
         assertEquals("2", FizzBuzzPartA.convert(2));
     }
+
+    @Test
+    void multiplesOf3ReturnFizz() {
+        assertEquals("Fizz", FizzBuzzPartA.convert(3));
+        assertEquals("Fizz", FizzBuzzPartA.convert(6));
+    }
 }
