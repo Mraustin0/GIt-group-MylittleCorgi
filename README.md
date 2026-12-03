@@ -14,8 +14,8 @@
 ## การแบ่งงาน
 | สมาชิก | Branch | ช่วงตัวเลข | ไฟล์ |
 |---|---|---|---|
-| PersonA | PersonA_1234 | 1-50 | `FizzBuzzPartA.java` / `FizzBuzzPartATest.java` |
-| PersonB | PersonB_5678 | 51-100 | `FizzBuzzPartB.java` / `FizzBuzzPartBTest.java` |
+| ภควัฒน์ สุขมณี | 673380418-9   | 1-50 | `FizzBuzzPartA.java` / `FizzBuzzPartATest.java` |
+| ธนนันต์ สาวิกัน | 673380586-8   | 51-100 | `FizzBuzzPartB.java` / `FizzBuzzPartBTest.java` |
 
 ## รันเทสต์
 ```
