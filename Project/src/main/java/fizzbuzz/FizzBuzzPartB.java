@@ -3,15 +3,19 @@ package fizzbuzz;
 public class FizzBuzzPartB {
 
     public static String convert(int n) {
-        if (n % 15 == 0) {
+        if (isDivisibleBy(n, 15)) {
             return "FizzBuzz";
         }
-        if (n % 3 == 0) {
+        if (isDivisibleBy(n, 3)) {
             return "Fizz";
         }
-        if (n % 5 == 0) {
+        if (isDivisibleBy(n, 5)) {
             return "Buzz";
         }
         return String.valueOf(n);
+    }
+
+    private static boolean isDivisibleBy(int n, int divisor) {
+        return n % divisor == 0;
     }
 }
