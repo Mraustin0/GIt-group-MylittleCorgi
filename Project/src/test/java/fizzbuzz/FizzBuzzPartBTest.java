@@ -34,4 +34,19 @@ class FizzBuzzPartBTest {
     void convert70ReturnsBuzz() {
         assertEquals("Buzz", FizzBuzzPartB.convert(70));
     }
+
+    @Test
+    void convert60ReturnsFizzBuzz() {
+        assertEquals("FizzBuzz", FizzBuzzPartB.convert(60));
+    }
+
+    @Test
+    void convert75ReturnsFizzBuzz() {
+        assertEquals("FizzBuzz", FizzBuzzPartB.convert(75));
+    }
+
+    @Test
+    void convert90ReturnsFizzBuzz() {
+        assertEquals("FizzBuzz", FizzBuzzPartB.convert(90));
+    }
 }
